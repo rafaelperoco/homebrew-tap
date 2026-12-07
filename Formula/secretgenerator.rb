@@ -5,21 +5,21 @@
 class Secretgenerator < Formula
   desc "Auditable random password generator for AI agents"
   homepage "https://github.com/rafaelperoco/secretgenerator"
-  version "2.0.0"
+  version "2.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rafaelperoco/secretgenerator/releases/download/v2.0.0/secretgenerator_2.0.0_darwin_amd64.tar.gz"
-      sha256 "0d30bbdb34d4af850e8f517a4689833a4e1f6e7298e2775d1d20a996c06d5340"
+      url "https://github.com/rafaelperoco/secretgenerator/releases/download/v2.3.0/secretgenerator_2.3.0_darwin_amd64.tar.gz"
+      sha256 "1b6bb74bd336281e95e24ac4d45f190c837005a9c2ac4b1b872f42899ac7a753"
 
       define_method(:install) do
         bin.install "secretgenerator"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rafaelperoco/secretgenerator/releases/download/v2.0.0/secretgenerator_2.0.0_darwin_arm64.tar.gz"
-      sha256 "c0097198d8b9828353d53139b376cb7cb61c2a897d81d977c1a4fbac8be50aab"
+      url "https://github.com/rafaelperoco/secretgenerator/releases/download/v2.3.0/secretgenerator_2.3.0_darwin_arm64.tar.gz"
+      sha256 "df98e16b326f5895a075372b7ffa135aaef14023ba39ab7c7bd8da2b25895be6"
 
       define_method(:install) do
         bin.install "secretgenerator"
@@ -29,15 +29,15 @@ class Secretgenerator < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rafaelperoco/secretgenerator/releases/download/v2.0.0/secretgenerator_2.0.0_linux_amd64.tar.gz"
-      sha256 "37ce4b7cf028df517db825c45284e119330227667da53a3bff200c2299a97085"
+      url "https://github.com/rafaelperoco/secretgenerator/releases/download/v2.3.0/secretgenerator_2.3.0_linux_amd64.tar.gz"
+      sha256 "5d90d0e478fdbaae86572ca5de8393c3c137149105b6e903e0e7897868267455"
       define_method(:install) do
         bin.install "secretgenerator"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rafaelperoco/secretgenerator/releases/download/v2.0.0/secretgenerator_2.0.0_linux_arm64.tar.gz"
-      sha256 "d4818a356b15c3263686762f82852ae592954211a8120d3b2f3209dfe615fba5"
+      url "https://github.com/rafaelperoco/secretgenerator/releases/download/v2.3.0/secretgenerator_2.3.0_linux_arm64.tar.gz"
+      sha256 "476e68558f77f9871bacf4857e166865578c380fc68eb9fadba323d3a552ea78"
       define_method(:install) do
         bin.install "secretgenerator"
       end
